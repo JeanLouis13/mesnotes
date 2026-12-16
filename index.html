@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MesNotes</title>
+  <meta name="description" content="Mes notes, listes, photos, dessins et rappels, synchronisés avec mon Google Drive.">
+  <meta name="theme-color" content="#1e2a4a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="icons/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="MesNotes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="icon-btn" title="Afficher ou masquer le menu" aria-label="Menu">☰</button>
+    <div class="brand"><img src="icons/icon-64.png" alt="" width="32" height="32"><span>MesNotes</span></div>
+    <div class="search" title="Rechercher dans toutes les notes (raccourci : /)">
+      <span class="search-ico">🔍</span>
+      <input id="search" type="search" placeholder="Rechercher" autocomplete="off" aria-label="Rechercher">
+      <button id="searchClear" class="icon-btn small" title="Effacer la recherche" aria-label="Effacer">✕</button>
+    </div>
+    <div class="top-actions">
+      <button id="syncBtn" class="icon-btn sync" title="Synchronisation" aria-label="Synchronisation"></button>
+      <button id="layoutBtn" class="icon-btn hide-mobile" title="Affichage en grille ou en liste" aria-label="Affichage">▦</button>
+      <button id="helpBtn" class="icon-btn" title="Aide (F1)" aria-label="Aide">❓</button>
+      <button id="settingsBtn" class="icon-btn" title="Paramètres" aria-label="Paramètres">⚙</button>
+      <button id="accountBtn" class="avatar" title="Compte Google" aria-label="Compte Google"></button>
+    </div>
+  </header>
+  <div class="layout">
+    <nav id="sidebar" aria-label="Menu"></nav>
+    <main id="main">
+      <div id="banner"></div>
+      <div id="composer"></div>
+      <div id="viewHead"></div>
+      <div id="notes"></div>
+    </main>
+  </div>
+  <button id="fab" class="fab" title="Nouvelle note" aria-label="Nouvelle note">＋</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/google.js"></script>
+  <script src="js/sync.js"></script>
+  <script src="js/types.js"></script>
+  <script src="js/draw.js"></script>
+  <script src="js/keep-import.js"></script>
+  <script src="js/help.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
